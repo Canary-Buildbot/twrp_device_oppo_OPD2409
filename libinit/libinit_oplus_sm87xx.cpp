@@ -119,6 +119,7 @@ void vendor_load_properties() {
     }
     // Set a prop to handle strongbox
     switch (prjname) {
+        case 24924:
         case 24816:
         case 24851:
             OverrideProperty("twrp.se.no_sb", "true");

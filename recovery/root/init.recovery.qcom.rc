@@ -32,6 +32,12 @@ on early-init && property:twrp.se.no_sb=true
     rm /vendor/odm/etc/vintf/manifest/manifest_oplus_keymint_aidl.xml
     rm /vendor/odm/etc/vintf/manifest/manifest_oplus_weaver_aidl.xml
 
+# OPPO Pad 4 Pro (prjname 24924): recovery does not pick up the HALs
+# declared under /vendor, so install the complete manifest for this device
+# only and leave the other devices in this tree untouched.
+on early-init && property:ro.boot.prjname=24924
+    copy /system/etc/vintf/manifest-ossi.xml /system/etc/vintf/manifest.xml
+
 on early-fs
     write /proc/sys/walt/sched_lib_name "recovery,Updater,updater,update_engine_sideload"
     write /proc/sys/walt/sched_lib_mask_force 255

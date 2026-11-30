@@ -12,6 +12,7 @@
 - OnePlus Ace 6 (CN)
 - OnePlus Turbo 6 (CN)
 - OnePlus Pad 2 Pro (CN)
+- OPPO Pad 4 Pro (CN)
 
 ## Build it yourself?
 
